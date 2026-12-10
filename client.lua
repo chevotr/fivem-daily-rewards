@@ -1,0 +1,5 @@
+RegisterNetEvent('orbit_rewards:notice', function(message)
+    BeginTextCommandThefeedPost('STRING')
+    AddTextComponentSubstringPlayerName(message)
+    EndTextCommandThefeedPostTicker(false, false)
+end)

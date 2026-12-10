@@ -1,0 +1,1 @@
+Rewards = { dailyPoints = 100 }
